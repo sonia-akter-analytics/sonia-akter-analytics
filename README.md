@@ -1,16 +1,25 @@
-## Hi, I'm sonia 👋
+# Hi, I'm Sonia 👋
 
-<!--
-**sonia-akter-analytics/sonia-akter-analytics** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a data analyst based in Cambridge, UK, with an MSc in Business Intelligence and Analytics from the University of Huddersfield. I enjoy turning messy real-world data into clear findings, especially in healthcare and the public sector.
 
-Here are some ideas to get you started:
+## 🛠️ Skills
+- **Python:** pandas, matplotlib, statsmodels, Jupyter
+- **SQL**, **Excel**, **SPSS**
+- **Tableau** for dashboards
+- **Forecasting:** Holt-Winters, ARIMA, XGBoost, LSTM (from my MSc dissertation)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📊 Projects
+
+### [NHS A&E Performance Analysis](https://github.com/sonia-akter-analytics/nhs-ae-performance-analysis)
+*Independent project · Python · NHS England open data*
+
+Analysed 24 months of NHS England A&E data in Python: seasonal patterns, hospital and regional benchmarking, links to bed pressure, and a forecast validated against newly published data.
+
+### Retail Sales Forecasting
+*MSc dissertation · Python · Machine learning and time series*
+
+Compared XGBoost, ARIMA, LSTM and Holt-Winters for forecasting weekly Walmart sales. XGBoost performed best, with about 48% lower error (MAE) than ARIMA.
+
+## 📫 Contact
+- [LinkedIn](https://www.linkedin.com/in/sonia-akter-hr)
+- Email: soniaakter4085@gmail.com
